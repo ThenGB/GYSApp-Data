@@ -1,0 +1,61 @@
+{
+  "track": "hymnals",
+  "releaseTag": "hymnals-2026.05.21",
+  "publishedAt": "2026-05-21T06:43:40.814388Z",
+  "packages": [
+    {
+      "code": "KR",
+      "version": "2026.05.21",
+      "fileName": "kr.gyspkg",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/hymnals-2026.05.21/kr.gyspkg",
+      "installFileName": "kr_master.pdf",
+      "sizeBytes": 4438711,
+      "checksumSha256": "9bcb326de098daff0e5f6c799a4eab036e0cec872b71990660fce08bdfddcea6"
+    },
+    {
+      "code": "HYMNE",
+      "version": "2026.05.21",
+      "fileName": "hymne.gyspkg",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/hymnals-2026.05.21/hymne.gyspkg",
+      "installFileName": "hymne_master.pdf",
+      "sizeBytes": 4949095,
+      "checksumSha256": "eda566d946d5fe0ad1eff34cba991d518ff573253ce53f796edeb92cafa9fb27"
+    },
+    {
+      "code": "MDR",
+      "version": "2026.05.21",
+      "fileName": "mdr.gyspkg",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/hymnals-2026.05.21/mdr.gyspkg",
+      "installFileName": "mdr_master.pdf",
+      "sizeBytes": 8765975,
+      "checksumSha256": "9ebb3c0d76005f157d10d688e6b3dff33cb56dc54167164c5aa3ad4215100310"
+    },
+    {
+      "code": "ASM-I",
+      "version": "2026.05.21",
+      "fileName": "asm_i.gyspkg",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/hymnals-2026.05.21/asm_i.gyspkg",
+      "installFileName": "asm_i_master.pdf",
+      "sizeBytes": 457687,
+      "checksumSha256": "1b15a01cecdf7dfb03c5ba88d15303cd6598e7d27ed2b2d7d859a10f08b0ce28"
+    },
+    {
+      "code": "ASM-M",
+      "version": "2026.05.21",
+      "fileName": "asm_m.gyspkg",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/hymnals-2026.05.21/asm_m.gyspkg",
+      "installFileName": "asm_m_master.pdf",
+      "sizeBytes": 240087,
+      "checksumSha256": "b89c03f73d4ad3e7f9612ad2fc14069ebf41aae59bfcb135c0f92c169fa43d52"
+    },
+    {
+      "code": "ASM-P",
+      "version": "2026.05.21",
+      "fileName": "asm_p.gyspkg",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/hymnals-2026.05.21/asm_p.gyspkg",
+      "installFileName": "asm_p_master.pdf",
+      "sizeBytes": 477239,
+      "checksumSha256": "27d7863608021cf4577e13ad8474199f4f8c22899a0294607ff35b637348fc93"
+    }
+  ]
+}
