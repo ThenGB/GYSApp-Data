@@ -1,0 +1,16 @@
+﻿{
+    "packages":  [
+                     {
+                         "version":  "2026.06.30",
+                         "code":  "GeneralUser-GS",
+                         "installFileName":  "GeneralUser-GS.sf2",
+                         "downloadUrl":  "https://github.com/ThenGB/GYSApp-Data/releases/download/soundfont-2026.06.30/GeneralUser-GS.sf2",
+                         "sizeBytes":  32319396,
+                         "fileName":  "GeneralUser-GS.sf2",
+                         "checksumSha256":  "9575028C7A1F589F5770FCCC8CFF2734566AF40CD26ED836944E9A5152688CFE"
+                     }
+                 ],
+    "publishedAt":  "2026-06-30T00:00:00Z",
+    "releaseTag":  "soundfont-2026.06.30",
+    "track":  "soundfont"
+}
