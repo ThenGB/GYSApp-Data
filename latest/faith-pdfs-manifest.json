@@ -7,11 +7,11 @@
   "items": [
     {
       "number": 1,
-      "name": "01-Yesus Kristus.pdf",
-      "asset": "01-Yesus Kristus.pdf",
+      "name": "01-Yesus.Kristus.pdf",
+      "asset": "01-Yesus.Kristus.pdf",
       "size": 2555107,
       "sha256": "12d658163b9fcf7bfec3eb150eb1064fb6d597f37220e992186923458164e682",
-      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/01-Yesus%20Kristus.pdf"
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/01-Yesus.Kristus.pdf"
     },
     {
       "number": 2,
@@ -39,27 +39,27 @@
     },
     {
       "number": 5,
-      "name": "05-Roh Kudus.pdf",
-      "asset": "05-Roh Kudus.pdf",
+      "name": "05-Roh.Kudus.pdf",
+      "asset": "05-Roh.Kudus.pdf",
       "size": 2560131,
       "sha256": "706c92cf13329f56372ca323e2d44d74f0d1bcad468268bf870fded5f29bcbba",
-      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/05-Roh%20Kudus.pdf"
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/05-Roh.Kudus.pdf"
     },
     {
       "number": 6,
-      "name": "06-Basuh Kaki.pdf",
-      "asset": "06-Basuh Kaki.pdf",
+      "name": "06-Basuh.Kaki.pdf",
+      "asset": "06-Basuh.Kaki.pdf",
       "size": 1852932,
       "sha256": "8254ac86e46d584bb9958eee5046de4bc0df893a393949ddddc0575283a3e5d0",
-      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/06-Basuh%20Kaki.pdf"
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/06-Basuh.Kaki.pdf"
     },
     {
       "number": 7,
-      "name": "07-Perjamuan Kudus.pdf",
-      "asset": "07-Perjamuan Kudus.pdf",
+      "name": "07-Perjamuan.Kudus.pdf",
+      "asset": "07-Perjamuan.Kudus.pdf",
       "size": 2531986,
       "sha256": "b762ce5e0eb3e21056a4b5ff6b15d76eccbb7ce46119e34c2b1beaa1d014e948",
-      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/07-Perjamuan%20Kudus.pdf"
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/07-Perjamuan.Kudus.pdf"
     },
     {
       "number": 8,
