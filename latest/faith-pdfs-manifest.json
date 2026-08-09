@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "kind": "faith-pdfs",
+  "tag": "faith-pdfs-2026.08.09-1",
+  "generatedAt": "2026-08-09T17:19:53.102181+00:00",
+  "source": "legacy-firebase-migration",
+  "items": [
+    {
+      "number": 1,
+      "name": "01-Yesus Kristus.pdf",
+      "asset": "01-Yesus Kristus.pdf",
+      "size": 2555107,
+      "sha256": "12d658163b9fcf7bfec3eb150eb1064fb6d597f37220e992186923458164e682",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/01-Yesus%20Kristus.pdf"
+    },
+    {
+      "number": 2,
+      "name": "02-Alkitab.pdf",
+      "asset": "02-Alkitab.pdf",
+      "size": 2234619,
+      "sha256": "6b1383c709d963480d5511d5ba7f018872b54f0fc751947e54c1bbb916f4449a",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/02-Alkitab.pdf"
+    },
+    {
+      "number": 3,
+      "name": "03-Gereja.pdf",
+      "asset": "03-Gereja.pdf",
+      "size": 2421285,
+      "sha256": "2434795ea748d2022c6baecbbcfd93ebc0060b1bf992e5ec188966b7b642cb7d",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/03-Gereja.pdf"
+    },
+    {
+      "number": 4,
+      "name": "04-Baptisan.pdf",
+      "asset": "04-Baptisan.pdf",
+      "size": 1915711,
+      "sha256": "44cedf4074cf6f23c3b023e42c941bcdb49a759dd69dbc421fb210669c1e96d8",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/04-Baptisan.pdf"
+    },
+    {
+      "number": 5,
+      "name": "05-Roh Kudus.pdf",
+      "asset": "05-Roh Kudus.pdf",
+      "size": 2560131,
+      "sha256": "706c92cf13329f56372ca323e2d44d74f0d1bcad468268bf870fded5f29bcbba",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/05-Roh%20Kudus.pdf"
+    },
+    {
+      "number": 6,
+      "name": "06-Basuh Kaki.pdf",
+      "asset": "06-Basuh Kaki.pdf",
+      "size": 1852932,
+      "sha256": "8254ac86e46d584bb9958eee5046de4bc0df893a393949ddddc0575283a3e5d0",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/06-Basuh%20Kaki.pdf"
+    },
+    {
+      "number": 7,
+      "name": "07-Perjamuan Kudus.pdf",
+      "asset": "07-Perjamuan Kudus.pdf",
+      "size": 2531986,
+      "sha256": "b762ce5e0eb3e21056a4b5ff6b15d76eccbb7ce46119e34c2b1beaa1d014e948",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/07-Perjamuan%20Kudus.pdf"
+    },
+    {
+      "number": 8,
+      "name": "08-Sabat.pdf",
+      "asset": "08-Sabat.pdf",
+      "size": 2825337,
+      "sha256": "bc64d3db3718c6736d9eb2c0280598105d2497c8d5987f94e8117fc5d8703bf7",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/08-Sabat.pdf"
+    },
+    {
+      "number": 9,
+      "name": "09-Keselamatan.pdf",
+      "asset": "09-Keselamatan.pdf",
+      "size": 2068393,
+      "sha256": "e02129a1d07ed44c2ce471a3e28423b4da29eadea8b6f21d561a1b341b250d91",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/09-Keselamatan.pdf"
+    },
+    {
+      "number": 10,
+      "name": "10-Kristologi.pdf",
+      "asset": "10-Kristologi.pdf",
+      "size": 2052182,
+      "sha256": "14431c12370b6f7661c0c9f7d2301b10136cfbb2c149149af640a29a214b142c",
+      "downloadUrl": "https://github.com/ThenGB/GYSApp-Data/releases/download/faith-pdfs-2026.08.09-1/10-Kristologi.pdf"
+    }
+  ]
+}
