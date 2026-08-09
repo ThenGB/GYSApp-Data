@@ -1,0 +1,151 @@
+name: Import Faith PDFs
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/import_faith_pdfs.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-faith-pdfs
+  cancel-in-progress: false
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download legacy PDFs and build manifest
+        env:
+          REPOSITORY: ${{ github.repository }}
+          RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          set -euo pipefail
+          export TAG="faith-pdfs-$(date -u +%Y.%m.%d)-${RUN_NUMBER}"
+          echo "TAG=${TAG}" >> "$GITHUB_ENV"
+          mkdir -p dist latest
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          import pathlib
+          import urllib.parse
+          import urllib.request
+          from datetime import datetime, timezone
+
+          bucket = 'hatiku-4c1de.appspot.com'
+          prefix = '10dasar/'
+          api = (
+              'https://firebasestorage.googleapis.com/v0/b/'
+              f'{bucket}/o?prefix={urllib.parse.quote(prefix, safe="")}'
+          )
+          with urllib.request.urlopen(api, timeout=30) as response:
+              payload = json.load(response)
+
+          source_items = payload.get('items') or []
+          selected = {}
+          for item in source_items:
+              object_name = str(item.get('name') or '')
+              if not object_name.startswith(prefix):
+                  continue
+              filename = pathlib.PurePosixPath(object_name).name
+              try:
+                  number = int(filename.split('-', 1)[0])
+              except ValueError:
+                  continue
+              if 1 <= number <= 10 and number not in selected:
+                  selected[number] = object_name
+
+          missing = [number for number in range(1, 11) if number not in selected]
+          if missing:
+              raise SystemExit(f'Missing faith PDFs for belief numbers: {missing}')
+
+          tag = os.environ['TAG']
+          repository = os.environ['REPOSITORY']
+          manifest_items = []
+          for number in range(1, 11):
+              object_name = selected[number]
+              filename = pathlib.PurePosixPath(object_name).name
+              encoded = urllib.parse.quote(object_name, safe='')
+              media_url = (
+                  'https://firebasestorage.googleapis.com/v0/b/'
+                  f'{bucket}/o/{encoded}?alt=media'
+              )
+              destination = pathlib.Path('dist') / filename
+              with urllib.request.urlopen(media_url, timeout=60) as response:
+                  data = response.read()
+              if not data.startswith(b'%PDF'):
+                  raise SystemExit(f'{filename} is not a valid PDF payload')
+              destination.write_bytes(data)
+              digest = hashlib.sha256(data).hexdigest()
+              manifest_items.append({
+                  'number': number,
+                  'name': filename,
+                  'asset': filename,
+                  'size': len(data),
+                  'sha256': digest,
+                  'downloadUrl': (
+                      f'https://github.com/{repository}/releases/download/'
+                      f'{tag}/{urllib.parse.quote(filename)}'
+                  ),
+              })
+
+          manifest = {
+              'schemaVersion': 1,
+              'kind': 'faith-pdfs',
+              'tag': tag,
+              'generatedAt': datetime.now(timezone.utc).isoformat(),
+              'source': 'legacy-firebase-migration',
+              'items': manifest_items,
+          }
+          encoded_manifest = json.dumps(
+              manifest,
+              ensure_ascii=False,
+              indent=2,
+              sort_keys=False,
+          ) + '\n'
+          pathlib.Path('dist/faith-pdfs-manifest.json').write_text(
+              encoded_manifest,
+              encoding='utf-8',
+          )
+          pathlib.Path('latest/faith-pdfs-manifest.json').write_text(
+              encoded_manifest,
+              encoding='utf-8',
+          )
+          PY
+
+      - name: Publish GitHub release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create "$TAG" \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" \
+            --title "Faith PDFs ${TAG#faith-pdfs-}" \
+            --notes "Migrated 10 Dasar Kepercayaan PDFs from the legacy Firebase bucket. GYS App clients should use the checked-in latest/faith-pdfs-manifest.json and GitHub Release assets from this release." \
+            dist/*.pdf \
+            dist/faith-pdfs-manifest.json
+
+      - name: Commit latest manifest
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest/faith-pdfs-manifest.json
+          if git diff --cached --quiet; then
+            echo "Manifest is unchanged"
+            exit 0
+          fi
+          git commit -m "Publish faith PDF manifest ${TAG}"
+          git push origin HEAD:main
